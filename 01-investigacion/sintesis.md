@@ -10,6 +10,7 @@
 1.estudiantes con inasistencias reiteradas.
 
 2.alumnos con dificultades familiares, economicas, sociales o de salud.
+----------------------------
 
 
 **Acciones que corresponden:**
@@ -29,6 +30,7 @@
 
 5.realizar un seguimiento para favorecer la continuidad escolar.
 
+-----------------------------------------
 
 **Como comunicar a las familias respetando la privacidad:**
 
@@ -44,6 +46,7 @@
 
 4.evitar exponer al estudiante frente a otras personas.
 
+----------------------------------------------------------
 ## Hallazgos clave
 Marcá cada uno con **[VERIFICADO]** si lo contrastaste con la fuente original o **[REVISAR]** si no pudiste verificarlo.
 
@@ -55,7 +58,7 @@ Marcá cada uno con **[VERIFICADO]** si lo contrastaste con la fuente original o
 
 3.el acompañamiento del preceptor y la comunicación con las familias son importantes para prevenir el abandono escolar.[REVISAR]
 
-## Ideas que voy a usar en el plan de acción
+## Ideas que voy a usar en el plan de acción:
 
 
 1.Llevar un registro diario de las inasistencias y detectar faltas reiteradas.
