@@ -48,6 +48,7 @@
 4.evitar exponer al estudiante frente a otras personas.
 
 ----------------------------------------------------------
+
 ## Hallazgos clave
 
 Marcá cada uno con **[VERIFICADO]** si lo contrastaste con la fuente original o **[REVISAR]** si no pudiste verificarlo.
