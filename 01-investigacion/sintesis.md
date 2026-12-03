@@ -5,14 +5,14 @@
 ## Síntesis
 
 
-**alumnos que necesitan atención**
+**Alumnos que necesitan atención:**
 
 1.estudiantes con inasistencias reiteradas.
 
 2.alumnos con dificultades familiares, economicas, sociales o de salud.
 
 
-**acciones que corresponden**
+**Acciones que corresponden:**
 
 
 1.registrar y detectar las faltas frecuentes.
@@ -30,7 +30,7 @@
 5.realizar un seguimiento para favorecer la continuidad escolar.
 
 
-**como comunicar a las familias respetando la privacidad**
+**Como comunicar a las familias respetando la privacidad:**
 
 
 1.utilizar canales institucionales y privados.
