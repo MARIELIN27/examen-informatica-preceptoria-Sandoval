@@ -12,8 +12,6 @@
 
 2.alumnos con dificultades familiares, economicas, sociales o de salud.
 
-----------------------------
-
 
 **Acciones que corresponden:**
 
@@ -32,7 +30,6 @@
 
 5.realizar un seguimiento para favorecer la continuidad escolar.
 
------------------------------------------
 
 **Como comunicar a las familias respetando la privacidad:**
 
@@ -48,10 +45,12 @@
 
 4.evitar exponer al estudiante frente a otras personas.
 
+
 ----------------------------------------------------------
 
 
 ## Hallazgos clave
+
 
 Marcá cada uno con **[VERIFICADO]** si lo contrastaste con la fuente original o **[REVISAR]** si no pudiste verificarlo.
 
