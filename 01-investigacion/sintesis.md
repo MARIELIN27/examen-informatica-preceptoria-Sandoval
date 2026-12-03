@@ -3,7 +3,15 @@
 **Pregunta del caso:** ¿Qué estudiantes necesitan atención, qué acciones corresponden y cómo se lo comunicamos a las familias respetando la privacidad?
 
 ## Síntesis
-**alumnos que necesitan atención** estudiantes con inasistencias reiteradas, alumnos con dificultades familiares, economicas, sociales o de salud.
+
+
+**alumnos que necesitan atención**
+
+1.estudiantes con inasistencias reiteradas.
+
+2.alumnos con dificultades familiares, economicas, sociales o de salud.
+
+
 **acciones que corresponden**
 
 
