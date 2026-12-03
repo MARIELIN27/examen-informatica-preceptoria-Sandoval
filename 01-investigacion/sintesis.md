@@ -54,6 +54,7 @@
 
 Marcá cada uno con **[VERIFICADO]** si lo contrastaste con la fuente original o **[REVISAR]** si no pudiste verificarlo.
 
+
 1.las inasistencias reiteradas pueden afectar el aprendizaje y aumentar el riesgo de abandono escolar.[VERIFICADO]
 
 
@@ -61,6 +62,7 @@ Marcá cada uno con **[VERIFICADO]** si lo contrastaste con la fuente original o
 
 
 3.el acompañamiento del preceptor y la comunicación con las familias son importantes para prevenir el abandono escolar.[REVISAR]
+
 
 ## Ideas que voy a usar en el plan de acción:
 
