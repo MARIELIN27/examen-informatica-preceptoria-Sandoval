@@ -7,6 +7,7 @@
 
 **Alumnos que necesitan atención:**
 
+
 1.estudiantes con inasistencias reiteradas.
 
 2.alumnos con dificultades familiares, economicas, sociales o de salud.
@@ -48,6 +49,7 @@
 4.evitar exponer al estudiante frente a otras personas.
 
 ----------------------------------------------------------
+
 
 ## Hallazgos clave
 
