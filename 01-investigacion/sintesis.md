@@ -4,7 +4,6 @@
 
 ## Síntesis
 **alumnos que necesitan atención**
-
 -estudiantes con inasistencias reiteradas.
 
 -alumnos con dificultades familiares, economicas, sociales o de salud.
