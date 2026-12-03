@@ -51,7 +51,6 @@
 
 ## Hallazgos clave
 
-
 Marcá cada uno con **[VERIFICADO]** si lo contrastaste con la fuente original o **[REVISAR]** si no pudiste verificarlo.
 
 
@@ -67,7 +66,6 @@ Marcá cada uno con **[VERIFICADO]** si lo contrastaste con la fuente original o
 --------------------------------------------
 
 ## Ideas que voy a usar en el plan de acción:
-
 
 1.Llevar un registro diario de las inasistencias y detectar faltas reiteradas.
 
