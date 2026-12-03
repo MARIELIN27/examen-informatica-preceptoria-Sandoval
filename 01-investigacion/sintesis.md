@@ -4,8 +4,11 @@
 
 ## Síntesis
 **alumnos que necesitan atención**
+-----------------------------------
 -estudiantes con inasistencias reiteradas.
+-----------------------------------
 -alumnos con dificultades familiares, economicas, sociales o de salud.
+-----------------------------------
 **acciones que corresponden**
 -registrar y detectar las faltas frecuentes.
 -dialogar con el estudiante para conocer los motivos.
