@@ -10,6 +10,7 @@
 1.estudiantes con inasistencias reiteradas.
 
 2.alumnos con dificultades familiares, economicas, sociales o de salud.
+
 ----------------------------
 
 
